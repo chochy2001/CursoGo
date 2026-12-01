@@ -7,7 +7,7 @@ import "fmt"
 func main() {
 	pruebaVar := funcion("Jorge")
 	fmt.Println(pruebaVar())
-	apellido = "Perez"
+	// apellido = "Perez" // No compila: apellido solo existe dentro de funcion.
 	fmt.Println(pruebaVar())
 }
 

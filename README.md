@@ -21,6 +21,8 @@ Cada módulo está enriquecido con **ejercicios prácticos** para que pongas a p
 Para ejecutar los ejemplos de código, abre tu terminal y ejecuta el comando:
 ```go run nombre_del_archivo.go```
 
+En Primeros Pasos, los ejercicios 2, 3 y 4 son plantillas. Completa las declaraciones que pide cada consigna antes de ejecutarlos.
+
 ## 🌐 Enlaces del Curso
 
 Encuentra todo el código fuente y ejemplos interactivos en el [Go Playground](https://docs.google.com/document/d/1_Ym7mwfP-WE-mJVEvMsm_9uoo0a9c20gL_-02fM_fiM/edit?pli=1).
