@@ -7,16 +7,15 @@ package main
 
 import "fmt"
 
-//var edad int
+var edad int
 var nombre string
 var dejasteReseña bool
 
-func main(){
-	edad = 49
+func main() {
+	edad = 50
 	nombre = "Capdesis"
 	dejasteReseña = true
 
-	resultado := fmt.Sprintf("\t%v,\t%v,\t%v\n",edad,nombre,dejasteReseña)
+	resultado := fmt.Sprintf("\t%v,\t%v,\t%v\n", edad, nombre, dejasteReseña)
 	fmt.Println(resultado)
 }
-
