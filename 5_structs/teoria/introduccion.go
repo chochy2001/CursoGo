@@ -2,20 +2,18 @@ package main
 
 import "fmt"
 
-/*
 type persona struct {
-	nombre,apellido   string
-	edad     uint8
-	estatura float32
-	sexo     bool
+	nombre, apellido string
+	edad             uint8
+	estatura         float32
+	sexo             bool
 }
 
-type estudiante struct{
+type estudiante struct {
 	persona
 	curso string
 	grupo int
 }
-*/
 
 func main() {
 	persona1 := persona{

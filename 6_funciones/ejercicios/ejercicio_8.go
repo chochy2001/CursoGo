@@ -7,8 +7,7 @@ import "fmt"
 func main() {
 	pruebaVar := funcion("Jorge")
 	fmt.Println(pruebaVar())
-	apellido = "Perez"
-	fmt.Println(pruebaVar())
+	// apellido es local a funcion y no se puede reasignar desde main.
 }
 
 func funcion(name string) func() string {

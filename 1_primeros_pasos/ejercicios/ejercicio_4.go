@@ -7,14 +7,13 @@ package main
 
 import "fmt"
 
-/*type Edad uint8
-var edad Edad
- */
+type Edad uint8
 
+var edad Edad
 
 func main() {
-	fmt.Printf("%v\n",edad)
-	fmt.Printf("%T\n",edad)
+	fmt.Printf("%v\n", edad)
+	fmt.Printf("%T\n", edad)
 	edad = 20
-	fmt.Printf("%v\n",edad)
+	fmt.Printf("%v\n", edad)
 }
