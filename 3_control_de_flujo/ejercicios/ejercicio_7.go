@@ -11,9 +11,14 @@ func main() {
 	for dia != "salir" {
 
 		fmt.Println("Ingresa el dia de la semana en español")
-		fmt.Scanf("%s", &dia)
+		// EOF sin "salir" dejaría dia sin cambios: bucle infinito (#3).
+		if _, err := fmt.Scanf("%s", &dia); err != nil {
+			break
+		}
 
 		switch dia {
+		case "salir":
+			// Salida explícita: sin mensaje de día inválido; el for termina.
 		case "lunes", "Lunes", "LUNES":
 			fmt.Println("Monday")
 		case "martes", "Martes", "MARTES":
@@ -30,7 +35,6 @@ func main() {
 			fmt.Println("Sunday")
 		default:
 			fmt.Println("No es un dia de la semana")
-			break
 		}
 	}
 
