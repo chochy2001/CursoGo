@@ -25,7 +25,7 @@ func main() {
 	}
 	mapa["Juan"] = []uint32{12345678, 87654321}
 
-	fmt.Println("\n\n")
+	fmt.Print("\n\n\n")
 	for clave, valor := range mapa {
 		fmt.Println("Nombre: ", clave)
 		for i, valor2 := range valor {
@@ -39,7 +39,7 @@ func main() {
 	delete(mapa, nombreContacto)
 	fmt.Println("Se eliminó el contacto: ", nombreContacto)
 
-	fmt.Println("\n\n")
+	fmt.Print("\n\n\n")
 	for clave, valor := range mapa {
 		fmt.Println("Nombre: ", clave)
 		for i, valor2 := range valor {
