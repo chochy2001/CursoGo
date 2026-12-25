@@ -1,28 +1,44 @@
 package main
 
 import (
-	"errors"
+	"bufio"
 	"fmt"
-	"io"
+	"os"
+	"strconv"
+	"strings"
 )
 
 func main() {
 	//Escribe un programa en donde se use el switch sin ninguna condición.
+	// Un solo lector por líneas: solo EOF o "0" + "salir" terminan el programa.
+	lector := bufio.NewScanner(os.Stdin)
 	for {
-		var edad uint8
-		var nombre string
 		fmt.Println("Ingrese su edad: ")
-		if _, err := fmt.Scanf("%d", &edad); err != nil {
-			if errors.Is(err, io.EOF) {
-				break
-			}
-			var resto string
-			fmt.Scanf("%s", &resto) // descarta el token inválido (#3)
+		if !lector.Scan() {
+			break // EOF
+		}
+		texto := strings.TrimSpace(lector.Text())
+		if texto == "" {
+			fmt.Println("No escribiste nada, intenta de nuevo")
 			continue
 		}
-		fmt.Println("Ingresa tu nombre")
-		if _, err := fmt.Scanf("%s", &nombre); err != nil {
-			break // EOF: terminar limpio en vez de clasificar ceros (#3)
+		numero, err := strconv.ParseUint(texto, 10, 8)
+		if err != nil {
+			fmt.Println("Escribe un número entre 0 y 255")
+			continue
+		}
+		edad := uint8(numero)
+
+		var nombre string
+		for nombre == "" {
+			fmt.Println("Ingresa tu nombre")
+			if !lector.Scan() {
+				return // EOF
+			}
+			nombre = strings.TrimSpace(lector.Text())
+			if nombre == "" {
+				fmt.Println("El nombre no puede estar vacío")
+			}
 		}
 
 		// La salida se evalúa antes del switch: si no, el caso de Pedro

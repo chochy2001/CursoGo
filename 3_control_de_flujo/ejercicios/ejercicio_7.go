@@ -1,19 +1,31 @@
 package main
 
-import "fmt"
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strings"
+)
 
 func main() {
 	//Escribe un programa donde se use switch para imprimir el nombre de la semana en ingles
 	//Que el usuario lo escriba en español y lo imprimas en ingles.
 	var dia string
+	// Un solo lector por líneas: una línea vacía no termina el programa.
+	lector := bufio.NewScanner(os.Stdin)
 	fmt.Println("Escribe 'salir' para salir")
 
 	for dia != "salir" {
 
 		fmt.Println("Ingresa el dia de la semana en español")
-		// EOF sin "salir" dejaría dia sin cambios: bucle infinito (#3).
-		if _, err := fmt.Scanf("%s", &dia); err != nil {
+		// Scan() es false solo con EOF: sin esto habría bucle infinito (#3).
+		if !lector.Scan() {
 			break
+		}
+		dia = strings.TrimSpace(lector.Text())
+		if dia == "" {
+			fmt.Println("No escribiste nada, intenta de nuevo")
+			continue
 		}
 
 		switch dia {
