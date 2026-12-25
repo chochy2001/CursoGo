@@ -16,7 +16,7 @@ func main() {
 	for i, v := range slice {
 		fmt.Println(i, v)
 	}
-	fmt.Println("\n")
+	fmt.Print("\n\n")
 
 	for i := 0; i < len(slice); i++ {
 		fmt.Println(i, slice[i])

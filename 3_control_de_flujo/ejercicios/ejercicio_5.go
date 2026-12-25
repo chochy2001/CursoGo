@@ -23,9 +23,9 @@ func main() {
 		fmt.Scanf("%d", &edad)
 
 		if edad >= 18 {
-			fmt.Println("Eres mayor de edad\n")
+			fmt.Print("Eres mayor de edad\n\n")
 		} else {
-			fmt.Println("Eres menor de edad\n")
+			fmt.Print("Eres menor de edad\n\n")
 		}
 		if edad == 0 {
 			break

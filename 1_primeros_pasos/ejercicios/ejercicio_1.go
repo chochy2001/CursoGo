@@ -26,9 +26,9 @@ func main(){
 	pi := 3.1416
 	//fmt.Println(edad, nombre, curso, pi)
 	fmt.Printf("%v, %T, %b, %o, %x\n", edad, edad, edad, edad, edad)
-	fmt.Printf("%v, %T, %b, %o, %x\n", nombre, nombre, nombre, nombre,nombre)
-	fmt.Printf("%v, %T, %b, %o, %x\n", curso, curso, curso, curso, curso)
-	fmt.Printf("%v, %T, %b, %o, %x\n", pi, pi, pi, pi, pi)
+	fmt.Printf("%s, %T, %q, %x\n", nombre, nombre, nombre, nombre)
+	fmt.Printf("%v, %T, %t\n", curso, curso, curso)
+	fmt.Printf("%v, %T, %f, %x\n", pi, pi, pi, pi)
 
 
 
