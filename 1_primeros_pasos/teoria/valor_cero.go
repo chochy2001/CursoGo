@@ -10,7 +10,7 @@ var complejo complex128
 
 func main() {
 	fmt.Println(nombre2)
-	fmt.Printf("%T, %v,%#v,%%,\n", nombre2,nombre2,nombre2,nombre2)
+	fmt.Printf("%T, %v,%#v,%%,\n", nombre2, nombre2, nombre2)
 	fmt.Println(edad2)
 	fmt.Printf("%T\n", edad2)
 	fmt.Println(peso)

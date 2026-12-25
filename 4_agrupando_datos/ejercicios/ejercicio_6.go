@@ -21,7 +21,7 @@ func main() {
 	for i, valor := range nombreAlumnos {
 		fmt.Println("El nombre del alumno en la posicion ", i, " es: ", valor)
 	}
-	fmt.Println("\n")
+	fmt.Print("\n\n")
 
 	for i := 0; i < len(nombreAlumnos); i++ {
 		fmt.Println("El nombre del alumno en la posicion ", i, " es: ", nombreAlumnos[i])

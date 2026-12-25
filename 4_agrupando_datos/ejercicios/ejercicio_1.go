@@ -18,7 +18,7 @@ func main() {
 	for i, v := range arreglo {
 		fmt.Println(i, v)
 	}
-	fmt.Println("\n")
+	fmt.Print("\n\n")
 
 	for i := 0; i < len(arreglo); i++ {
 		fmt.Println(i, arreglo[i])
