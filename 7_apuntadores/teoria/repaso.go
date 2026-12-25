@@ -38,9 +38,13 @@ func main() {
 
 	mp.PointerMethod()
 
-	// Solo ValueMethod está disponible para el valor
+	// mt es una variable direccionable: el compilador toma &mt implícitamente,
+	// así que PointerMethod() también es válido sobre el valor.
 	mt.ValueMethod()
-	mt.PointerMethod() // Esto dará un error de compilación
+	mt.PointerMethod() // Válido: mt es direccionable (equivale a (&mt).PointerMethod())
 
 	(&mt).PointerMethod() // Esto es válido
+
+	// Solo fallaría sobre un valor NO direccionable, por ejemplo:
+	// MyType{}.PointerMethod() // error de compilación: no es direccionable
 }
